@@ -1,2 +1,4 @@
 # notes
-Notes and small experiments.
+
+Notes and small experiments by WQ.
+
